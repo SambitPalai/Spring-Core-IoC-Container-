@@ -5,14 +5,17 @@ import java.util.Random;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Lazy;
 
+@Lazy
 @Configuration
 @ComponentScan(basePackages = "com")
 public class IocConfiguration {
-	 
-	@Bean
+	
+	@Lazy
+	@Bean("cRandom")
 	public Random createRandom() {
-		System.out.println("Random object created");
+		System.out.println("Ioc Config class | random object instatiated");
 		return new Random();
 	}
 	

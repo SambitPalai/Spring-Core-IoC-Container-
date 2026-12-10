@@ -10,8 +10,8 @@ public class NotReachable {
 	}
 	
 	@Bean
-	public Random notReachablecreateRandom() {
-		System.out.println("Random object created");
+	public Random createRandom() {
+		System.out.println("NotReachable class | random object instantiated");
 		return new Random();
 	}
 }

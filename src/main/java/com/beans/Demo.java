@@ -1,12 +1,14 @@
 package com.beans;
 
+import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
 
-@Component
+@Lazy
+@Component("d")
 public class Demo {
 
 	{
-		System.out.println("Demo object created");
+		System.out.println("Demo class | Demo object created");
 	}
 	
 }
