@@ -1,4 +1,4 @@
-package com.beans;
+package com.understadingBeansCreation;
 
 import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;

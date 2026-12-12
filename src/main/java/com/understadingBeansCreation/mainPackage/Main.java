@@ -1,4 +1,4 @@
-package com.mains;
+package com.understadingBeansCreation.mainPackage;
 
 import org.springframework.beans.factory.config.BeanDefinition;
 import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
@@ -7,7 +7,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 import com.config.IocConfiguration;
 
-public class DemoIoc1 {
+public class Main {
 	public static void main(String[] args) {	
 		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(IocConfiguration.class);
 	
@@ -54,5 +54,6 @@ public class DemoIoc1 {
 //		con.close();
  		cont.close();
 		
+ 		
 	}
 }

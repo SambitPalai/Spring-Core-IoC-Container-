@@ -1,4 +1,4 @@
-package com.beans;
+package com.understadingBeansCreation;
 
 import java.util.Random;
 
