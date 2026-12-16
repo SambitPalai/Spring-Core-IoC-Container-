@@ -17,7 +17,9 @@
 		1.5.1 Field/Variable dependency injection
 		1.5.2 Setter dependency injection
 		1.5.3 Constructor dependency injection
-
+	1.6 Working with properties file
+	1.7 Dependency Injection w.r.t interface
+	
 
 --------------------------------------------------------------------------------------------------
 
@@ -129,4 +131,42 @@ WHAT I DID EXTRA :--
  
 Properly formatted the files and packages in the project .
  
-   
+
+----------------------------------------------------------------------------------------------------------------
+
+WHAT WE DID ? (14/12/26)
+
+TOPICS :-
+1. Used properties file to store and retrieve info from the properties file.
+2. Dependency Injection w.r.t Interface
+
+STORING AND RETRIVAL FROM PROPERTIES FILE  :-
+1. Created a .properties file (location -> src/main/resources) and stored data inside it 
+2. Passed the variables in @Value() through expression language -> ${...} eg: @Value("${...}") 
+3. Added @PropertySource("classpath:SchemaConfig.properties") in the Configuration File so it would be able to access the properties file 
+4. Created a Main class where we executed the code and printed the output stored inside the properties file
+
+DEPENDENCY INJECTION W.R.T INTERFACE :-
+1. Created an interface Engine
+2. Created an implementation class Diesel Engine implements Engine
+3. Created a Main and Train class 
+4. From Main we called the Train class bean and used its bean to execute method switchOn().
+5. Inside switchOn() it needs engine interface object but as we know we can create object of interface hence IOC container implicitly handles it by creating object of its suitable implementation class 
+6. what ever is inside the method of that implementation class executes 	 
+
+CUSTOM INIT() AND DESTROY() :-
+1. Added Jakarta annotation api in pom.xml 
+2. created custom method for init() and destroy() annotated those custom methods with @PostConstruct and @PreDestroy
+3. we used this and the results were the custom init() executes first and then the business logic and then custom destroy() got executed 
+
+NOTE: When Spring creates a bean, it follows a predefined lifecycle. It knows that:
+- @PostConstruct marks a method to execute after dependency injection.
+- @PreDestroy marks a method to execute before bean destruction.
+
+PERSONAL CHANGES 
+1. Stored packages dependencyInjectionCode and valueInjectionCode in the injection package
+
+
+----------------------------------------------------------------------------------------------------------------
+
+
