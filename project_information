@@ -169,4 +169,22 @@ PERSONAL CHANGES
 
 ----------------------------------------------------------------------------------------------------------------
 
+WHAT WE DID ? (16/12/26)
 
+TOPICS :-
+1. Use of @Qualifier and @Primary
+2. @Qulaifier() is passed inside the constructor parameter or used on the @Qualifier("objName") Object Reference
+3. @Primary is used on the top of class
+
+REASON :-
+1. What if interface had multiple implementations .
+2. Then we try to create bean object of an interface , then which suitable implementation class bean object would be created by the IOC container
+3. Hence we will take help of @Qualifier and @Priamry these provide to priority to the which implementation class would be called 
+
+NOTE :-
+1. These two annotations were used in the case of DependencyInjection w.r.t Interface 
+2. If any one annotation is used then priority would be give to the one who holds the annotation
+3. If both of the annotation used together then @Qualifier is given the highest priority
+
+
+-----------------------------------------------------------------------------------------------------------------------
